@@ -113,7 +113,7 @@ The water-level information is displayed on the **Wokwi Serial Monitor** using U
 ---
 
 ## Program
-
+```
 #define SENSOR_PIN A0
 
 int adcValue;
@@ -166,7 +166,7 @@ void loop()
 
   delay(1000);
 }
-
+```
 ## Circuit Connections
 <img width="952" height="850" alt="image" src="https://github.com/user-attachments/assets/ce972329-0796-4c7d-bd30-0146203b01ec" />
 
